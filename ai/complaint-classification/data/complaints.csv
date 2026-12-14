@@ -1,0 +1,505 @@
+text,category
+Residents are not getting drinking water,WATER
+Traffic lights have stopped working,TRAFFIC
+There is no drinking water in our area,WATER
+The traffic light failure is causing congestion,TRAFFIC
+The lamp post is not illuminating the road at night,STREET_LIGHT
+There is no lighting on our street at night,STREET_LIGHT
+Garbage is accumulating near the school boundary,SANITATION
+There is a sparking electrical wire near the road,ELECTRICITY
+A section of the main road has collapsed,ROAD
+A street lamp has stopped working,STREET_LIGHT
+Several lamps are off along the residential street,STREET_LIGHT
+The water pipeline near our house is broken,WATER
+Water is not being supplied to the neighborhood,WATER
+Damaged pavement is causing traffic to slow down,ROAD
+The electricity pole has been damaged,ELECTRICITY
+The drainage channel is clogged near our houses,DRAINAGE
+A pothole is causing accidents in our street,ROAD
+Waste is blocking the drainage channel,DRAINAGE
+The road has broken sections,ROAD
+The street requires immediate garbage collection,SANITATION
+Vehicles are causing congestion near the market,TRAFFIC
+The lamp post is not functioning,STREET_LIGHT
+The public dustbin is overflowing with waste,SANITATION
+Residents are not receiving water,WATER
+Street lights are switched off at night,STREET_LIGHT
+There is no electricity in our street,ELECTRICITY
+The drinking water pipe is leaking,WATER
+The drain near our house is blocked,DRAINAGE
+Frequent power cuts in our area,ELECTRICITY
+The residential lane has a non-working street light,STREET_LIGHT
+Rainwater is not flowing through the drain,DRAINAGE
+A broken signal is causing traffic congestion,TRAFFIC
+There is a problem with the electric line,ELECTRICITY
+The garbage collection vehicle has not arrived,SANITATION
+Damaged road surface near the hospital entrance,ROAD
+A broken electrical connection is affecting the street,ELECTRICITY
+Traffic congestion occurs every morning near the college,TRAFFIC
+Several street lamps have failed in our area,STREET_LIGHT
+Many potholes are making driving difficult,ROAD
+Waste has not been removed for several days,SANITATION
+Waste disposal is not happening regularly in our area,SANITATION
+Plastic and household waste are scattered around the bin,SANITATION
+There is a problem with the power supply,ELECTRICITY
+An exposed electrical wire is creating a safety concern,ELECTRICITY
+Road repair is needed near the public school,ROAD
+There is heavy traffic near the broken signal,TRAFFIC
+Traffic is increasing because of the faulty signal,TRAFFIC
+A broken signal is causing congestion,TRAFFIC
+Light pole is not functioning,STREET_LIGHT
+The road surface is uneven and damaged,ROAD
+There is a bad smell from accumulated garbage,SANITATION
+The drinking water line is damaged outside our street,WATER
+Garbage has not been collected,SANITATION
+The road surface is uneven and badly worn out,ROAD
+Broken road near the school entrance,ROAD
+The main road is crowded with vehicles during peak hours,TRAFFIC
+The water pipeline is leaking,WATER
+The public water pipeline is leaking continuously,WATER
+There is a power outage in our neighborhood,ELECTRICITY
+The municipal water connection is not working,WATER
+The roadside is covered with dumped garbage,SANITATION
+Vehicles are stuck because the signal is broken,TRAFFIC
+Illegal parking is reducing road space,TRAFFIC
+Traffic congestion is severe near the school gate,TRAFFIC
+No water supply for two days,WATER
+Drain is blocked and wastewater is collecting on the road,DRAINAGE
+The stormwater drain is clogged with waste,DRAINAGE
+A busy intersection needs better traffic control,TRAFFIC
+Voltage fluctuation is damaging appliances,ELECTRICITY
+Garbage collection has not happened for a week,SANITATION
+The electric connection is not working,ELECTRICITY
+The signal pole at the junction is damaged,TRAFFIC
+A drain blockage is causing foul smelling water,DRAINAGE
+The street light near the junction needs repair,STREET_LIGHT
+The power supply is unstable,ELECTRICITY
+Frequent power cuts are affecting our neighborhood,ELECTRICITY
+Our street has had no water supply since yesterday,WATER
+The drain near our house is clogged,DRAINAGE
+Sewage is overflowing onto the street,DRAINAGE
+Vehicles are blocking the entrance to the market,TRAFFIC
+The light near the playground is not working,STREET_LIGHT
+Frequent power cuts are affecting our street,ELECTRICITY
+There is no street light near the bus stop,STREET_LIGHT
+The garbage collection service has been delayed,SANITATION
+The local power supply is unstable,ELECTRICITY
+The electricity supply has stopped,ELECTRICITY
+The drainage pipe is blocked,DRAINAGE
+The streetlight on our road has stopped working,STREET_LIGHT
+Uneven road is causing problems for two wheelers,ROAD
+There is very low water pressure in our area,WATER
+The water tank is not receiving the regular supply,WATER
+Street lamps are not functioning in our area,STREET_LIGHT
+Our area has no power,ELECTRICITY
+Garbage collection is delayed,SANITATION
+The public waste bin is overflowing,SANITATION
+Streetlight near the market is flickering,STREET_LIGHT
+The main street has several broken sections,ROAD
+One of the lights near the park is broken,STREET_LIGHT
+The light outside my house is not working,STREET_LIGHT
+The lamp on the road is damaged,STREET_LIGHT
+An electrical cable has fallen near the roadside,ELECTRICITY
+Blocked drainage is causing dirty water,DRAINAGE
+A broken street light is making the road unsafe,STREET_LIGHT
+No water is reaching our homes,WATER
+The traffic signal needs repair,TRAFFIC
+Vehicles are parked illegally along the busy road,TRAFFIC
+Rainwater is not flowing because the drain is blocked,DRAINAGE
+Illegal parking is blocking the service lane,TRAFFIC
+Our neighborhood has no water,WATER
+The road needs immediate repair,ROAD
+Garbage is piling up near the street,SANITATION
+Drinking water pipeline is leaking,WATER
+Power is going off repeatedly,ELECTRICITY
+Traffic signal is not working,TRAFFIC
+The lamp post is broken,STREET_LIGHT
+The roadside drain is filled with debris,DRAINAGE
+Food waste has accumulated near the residential lane,SANITATION
+A broken pipeline is causing water supply problems,WATER
+Waste has accumulated beside the road,SANITATION
+Large amounts of garbage are lying in the street,SANITATION
+The traffic signal is not functioning,TRAFFIC
+Traffic flow is affected by unauthorized parking,TRAFFIC
+Waste is blocking the drainage pipe,DRAINAGE
+A damaged power cable is hanging near the street,ELECTRICITY
+An electrical pole is damaged near the residential area,ELECTRICITY
+Heavy traffic is caused by a broken signal,TRAFFIC
+There is no water coming from the tap,WATER
+The street lamp is damaged and remains switched off,STREET_LIGHT
+Electricity service is unreliable in our area,ELECTRICITY
+Vehicles are facing problems because the traffic light is not working,TRAFFIC
+There is a broken light pole near the junction,STREET_LIGHT
+The drainage system needs immediate cleaning,DRAINAGE
+Residents are facing repeated electrical interruptions,ELECTRICITY
+Road damage is causing accidents in our area,ROAD
+The garbage bin near the school is full,SANITATION
+Road surface has completely broken near the market,ROAD
+The connecting road is damaged and difficult to use,ROAD
+A large crack runs across the residential road,ROAD
+Household waste is piling up in our area,SANITATION
+Several homes have lost electricity,ELECTRICITY
+Our houses are not receiving municipal water,WATER
+A clogged drainage pipe is causing flooding on the lane,DRAINAGE
+The public waste container has not been emptied,SANITATION
+Potholes have formed along the road near the bus depot,ROAD
+Power has been unavailable since morning,ELECTRICITY
+There is no drinking water in our street,WATER
+The public drinking water connection is not working,WATER
+The drainage channel is completely clogged,DRAINAGE
+The junction traffic light has stopped working,TRAFFIC
+The electric pole has developed visible damage,ELECTRICITY
+Drain is blocked near my house,DRAINAGE
+Water supply is unavailable since yesterday,WATER
+The road becomes dark because the streetlight is off,STREET_LIGHT
+There is a power failure in our area,ELECTRICITY
+Two street lights are not working near the bus stand,STREET_LIGHT
+Garbage has been dumped near our houses,SANITATION
+Street lights are damaged in our area,STREET_LIGHT
+Our street is experiencing a power cut,ELECTRICITY
+The street light near the bus stop is not working,STREET_LIGHT
+A queue of vehicles is forming near the intersection,TRAFFIC
+Road repair is needed in our neighborhood,ROAD
+The neighborhood drain has not been cleared,DRAINAGE
+Several potholes are present near the bus stand,ROAD
+The garbage collection service is delayed,SANITATION
+The light pole near the temple is not functioning,STREET_LIGHT
+There is a leak in the main drinking water line,WATER
+The electric pole has a problem,ELECTRICITY
+Water is stagnating because the drainage outlet is blocked,DRAINAGE
+The sewage drain requires immediate cleaning,DRAINAGE
+The main water pipe has broken near the junction,WATER
+Several road cracks have appeared near the railway crossing,ROAD
+The road junction has a faulty traffic light,TRAFFIC
+Vehicles are having difficulty because of damaged roads,ROAD
+A loose electrical wire is hanging from the pole,ELECTRICITY
+Drainage water is overflowing onto the road,DRAINAGE
+The area has been without drinking water for two days,WATER
+Road near the temple has broken pavement,ROAD
+The main road streetlight needs maintenance,STREET_LIGHT
+Water is not reaching our houses,WATER
+The road is completely dark because the street lamp is broken,STREET_LIGHT
+Uncollected waste is accumulating near the market,SANITATION
+The road near the school is in poor condition,ROAD
+Power supply is unavailable in our street,ELECTRICITY
+Deep pothole near the market entrance is damaging vehicles,ROAD
+There is no tap water in the apartment area,WATER
+A transformer near the area appears to have a problem,ELECTRICITY
+The signal junction has serious congestion,TRAFFIC
+Sewage water has entered the residential lane,DRAINAGE
+Electricity has been unavailable for several hours,ELECTRICITY
+Sewage is spreading onto the road,DRAINAGE
+Vehicles are stuck because the signal is not working,TRAFFIC
+A leaking water pipe is wasting a large amount of water,WATER
+There is a shortage of water in our street,WATER
+Drainage is blocked near the school entrance,DRAINAGE
+The electricity line requires urgent inspection,ELECTRICITY
+Electricity has gone off in our street,ELECTRICITY
+Water is not available in our area,WATER
+The street lamp is not working,STREET_LIGHT
+The sewer line near the market is overflowing,DRAINAGE
+The drain is blocked and causing waterlogging,DRAINAGE
+Power keeps going off repeatedly,ELECTRICITY
+The road is damaged near the hospital,ROAD
+Traffic lights are not working,TRAFFIC
+The road signal is not functioning,TRAFFIC
+Residents are complaining about irregular waste collection,SANITATION
+There is a lot of waste on the roadside,SANITATION
+Sewage is backing up near several houses,DRAINAGE
+Water supply has been stopped for three days,WATER
+Overflowing waste bins are causing an unpleasant smell,SANITATION
+Plastic waste is scattered around the neighborhood,SANITATION
+There are frequent electricity failures,ELECTRICITY
+Electricity pole is damaged,ELECTRICITY
+The tap has no water,WATER
+Water supply stopped suddenly this morning,WATER
+Drinking water is not reaching several houses,WATER
+The municipal garbage service is not collecting waste,SANITATION
+There is a huge pile of garbage near the market,SANITATION
+Water supply stopped this morning,WATER
+Power supply is interrupted,ELECTRICITY
+Traffic lights are not functioning,TRAFFIC
+A lamp near the hospital road is not turning on,STREET_LIGHT
+Traffic signal is broken at the junction,TRAFFIC
+The street light near our house is not working,STREET_LIGHT
+The lamp outside the building is broken,STREET_LIGHT
+Broken asphalt is present near the market road,ROAD
+Road has many cracks and needs repair,ROAD
+The junction is experiencing long traffic delays,TRAFFIC
+Our water connection is not working,WATER
+A damaged drain is causing wastewater to spill onto the street,DRAINAGE
+Road has developed deep holes after recent heavy rain,ROAD
+The drainage system needs cleaning,DRAINAGE
+The garbage area is dirty,SANITATION
+Large pothole beside the bus stop needs immediate repair,ROAD
+Sewage is overflowing from the roadside drain,DRAINAGE
+Our street is experiencing repeated power outages,ELECTRICITY
+Household garbage is accumulating on the roadside,SANITATION
+Several homes are affected by the water shortage,WATER
+Roadside parking is causing problems for moving vehicles,TRAFFIC
+Our street is dark at night,STREET_LIGHT
+Cracks and damaged asphalt are visible on the service road,ROAD
+The light pole near the school is damaged,STREET_LIGHT
+The street lamp needs immediate repair,STREET_LIGHT
+The roadside drainage system needs cleaning,DRAINAGE
+Vehicles cannot move properly because the signal is broken,TRAFFIC
+Our area has been without power since morning,ELECTRICITY
+Broken pavement is causing problems for vehicles,ROAD
+The electricity connection is not working,ELECTRICITY
+The junction signal is damaged,TRAFFIC
+Drain is overflowing after rain,DRAINAGE
+Power outage has continued for several hours,ELECTRICITY
+Dirty water is coming out of the blocked drain,DRAINAGE
+Traffic movement is slow near the bus stand,TRAFFIC
+Water supply is irregular in our street,WATER
+The school area needs better traffic management,TRAFFIC
+There is a deep pothole near the market,ROAD
+The road has poor street lighting,STREET_LIGHT
+Open drain is creating problems in our street,DRAINAGE
+A streetlight has stopped working near the school,STREET_LIGHT
+There is waste dumped on the roadside,SANITATION
+Trash has been dumped near the park,SANITATION
+There are dangerous potholes near the hospital,ROAD
+Water pipe is broken near my house,WATER
+Road signal is damaged,TRAFFIC
+The signal pole is damaged,TRAFFIC
+A blocked sewer is causing water to collect near the street,DRAINAGE
+A broken streetlight is leaving the lane poorly lit,STREET_LIGHT
+The garbage bin is completely full,SANITATION
+Residents have not received municipal water for three days,WATER
+The public water pipe is damaged,WATER
+The traffic signal at the junction is broken,TRAFFIC
+Garbage has been left outside the apartments,SANITATION
+The street is experiencing an unexpected power outage,ELECTRICITY
+The road has no working lights at night,STREET_LIGHT
+There is no electricity in our neighborhood,ELECTRICITY
+Traffic is being affected by the signal failure,TRAFFIC
+Sewage water is spreading on the road,DRAINAGE
+Sewage water is overflowing onto the street,DRAINAGE
+The public garbage bin is full and needs collection,SANITATION
+Street light is not working,STREET_LIGHT
+The main street has several dangerous potholes,ROAD
+Power supply is interrupted frequently,ELECTRICITY
+Several bins are overflowing near the bus stand,SANITATION
+Waste has been lying on the street for days,SANITATION
+Rainwater is accumulating because the drain is blocked,DRAINAGE
+Dirty water is overflowing from the drain,DRAINAGE
+Potholes are spread across the main residential road,ROAD
+Traffic is frequently congested near the railway station,TRAFFIC
+Vehicles are struggling because the road is damaged,ROAD
+Street lights are not functioning on the main lane,STREET_LIGHT
+Broken pavement is making travel difficult near the college,ROAD
+Street is full of potholes after the rain,ROAD
+Sewage water is flowing onto the road,DRAINAGE
+Water is overflowing from the roadside drain,DRAINAGE
+The traffic signal needs urgent repair,TRAFFIC
+Water supply has stopped completely,WATER
+The open drain is overflowing,DRAINAGE
+Traffic is being delayed because of roadside parking,TRAFFIC
+The drainage channel is overflowing after rain,DRAINAGE
+Wastewater is overflowing from the open drain,DRAINAGE
+The road surface is badly cracked,ROAD
+Power supply has stopped near the apartment complex,ELECTRICITY
+Water pressure is very low in our neighborhood,WATER
+Several street lights are not working,STREET_LIGHT
+There is stagnant water because of blocked drainage,DRAINAGE
+The community garbage area needs cleaning,SANITATION
+Large pothole on the main road,ROAD
+A large pothole is present near the school,ROAD
+Household garbage is scattered near the street corner,SANITATION
+No light on the road at night,STREET_LIGHT
+Residents are waiting for restoration of water service,WATER
+Public garbage bin is overflowing,SANITATION
+The lane has deep potholes and loose road material,ROAD
+The street light has stopped working,STREET_LIGHT
+A deep hole has formed in the middle of the road,ROAD
+Night visibility is poor because the street lamps are off,STREET_LIGHT
+Municipal water is unavailable in our locality,WATER
+Vehicles are creating a bottleneck at the junction,TRAFFIC
+Water is accumulating because the drain is blocked,DRAINAGE
+Garbage has not been collected from our street,SANITATION
+The electricity connection to several houses is down,ELECTRICITY
+The road surface is badly damaged,ROAD
+The road is damaged after heavy rain,ROAD
+Several lamps are switched off,STREET_LIGHT
+The street light needs repair,STREET_LIGHT
+The main road is in very poor condition,ROAD
+Uncollected waste is causing a bad smell,SANITATION
+The main road needs urgent repair,ROAD
+The road is blocked by improperly parked vehicles,TRAFFIC
+The lamp outside the community hall is not working,STREET_LIGHT
+Dirty water is accumulating beside the road,DRAINAGE
+Electricity is not available in the residential block,ELECTRICITY
+Waste is blocking part of the roadside,SANITATION
+There are large cracks on the road,ROAD
+Power has been interrupted repeatedly since morning,ELECTRICITY
+Garbage is scattered around the neighborhood,SANITATION
+Dirty water is coming from the tap,WATER
+Our area is facing a drinking water shortage,WATER
+A faulty signal is causing heavy traffic,TRAFFIC
+Waste is piling up beside the residential road,SANITATION
+Stagnant water is present because of poor drainage,DRAINAGE
+Street lighting is not available,STREET_LIGHT
+Water pressure is extremely low in our area,WATER
+Municipal waste has accumulated beside the community center and needs collection,SANITATION
+Water supply is irregular in our residential area,WATER
+The signal at the junction is broken,TRAFFIC
+Garbage is not being collected from our street,SANITATION
+Waste is accumulating near the houses,SANITATION
+Several potholes are making travel dangerous,ROAD
+The drainage system is blocked,DRAINAGE
+Heavy traffic is building up near the main junction,TRAFFIC
+The market entrance is congested because of parked vehicles,TRAFFIC
+Stagnant water is present because of a blocked drain,DRAINAGE
+The neighborhood drainage line requires maintenance,DRAINAGE
+Vehicles are blocking access to the community center,TRAFFIC
+Rainwater is remaining on the road because the drain is blocked,DRAINAGE
+The locality is facing an irregular drinking water supply,WATER
+The residential lane has insufficient street lighting,STREET_LIGHT
+Traffic queues are forming near the signal junction,TRAFFIC
+A loose electrical cable is visible near the roadside,ELECTRICITY
+The road outside the school has poor street lighting,STREET_LIGHT
+Traffic is slow because vehicles are stopping on the road,TRAFFIC
+The street lighting near the community hall needs maintenance,STREET_LIGHT
+The public water tap has stopped providing water,WATER
+A large uneven patch is present on the road near the post office,ROAD
+The drainage outlet near the market needs cleaning,DRAINAGE
+The main intersection has frequent vehicle congestion,TRAFFIC
+The streetlight near the railway crossing is off,STREET_LIGHT
+A blocked channel is preventing water from flowing away,DRAINAGE
+Illegal parking is blocking part of the residential road,TRAFFIC
+The lamp near the bus shelter has stopped functioning,STREET_LIGHT
+Residents are requesting regular garbage collection in this lane,SANITATION
+Uncollected garbage is accumulating near the apartment entrance,SANITATION
+A street lamp near the playground is not functioning,STREET_LIGHT
+The public bin near the park has not been emptied,SANITATION
+A section of the road near the playground requires resurfacing,ROAD
+The public waste bin is overflowing near the bus stop,SANITATION
+Municipal water pressure has dropped considerably this week,WATER
+Traffic movement is difficult near the bus terminal,TRAFFIC
+Overflowing bins are attracting insects near the shops,SANITATION
+Water supply is being interrupted repeatedly in our area,WATER
+A drainage pipe appears blocked near the bus stop,DRAINAGE
+Improper parking is obstructing vehicles near the market,TRAFFIC
+The lane near the community center needs road maintenance,ROAD
+Mixed waste has accumulated near the school boundary,SANITATION
+Traffic flow is affected by roadside vendor vehicles,TRAFFIC
+A streetlight is flickering throughout the night,STREET_LIGHT
+The water distribution line appears damaged near the market,WATER
+Garbage has remained uncollected outside the community hall,SANITATION
+The street power connection needs inspection,ELECTRICITY
+The power line near the road appears damaged,ELECTRICITY
+One of the lamp posts near the temple is broken,STREET_LIGHT
+The electrical line near the school requires maintenance,ELECTRICITY
+The community waste area requires cleaning and collection,SANITATION
+Plastic waste is scattered around the public collection point,SANITATION
+Streetlights are not illuminating part of the main road,STREET_LIGHT
+The apartment area is experiencing repeated power failures,ELECTRICITY
+The light near the junction is not turning on,STREET_LIGHT
+Illegal parking is affecting traffic flow near the hospital,TRAFFIC
+Several small potholes are present along the school approach road,ROAD
+The stormwater channel needs cleaning near the junction,DRAINAGE
+The road near the clinic has a non-working streetlight,STREET_LIGHT
+Dirty wastewater is collecting near the street corner,DRAINAGE
+Roadside parking is creating a bottleneck near the junction,TRAFFIC
+Water is not reaching houses at the end of the street,WATER
+The service road has developed several deep cracks,ROAD
+The streetlight near the public library has failed,STREET_LIGHT
+The approach road to the market has several potholes,ROAD
+The residential road has deteriorated after repeated rainfall,ROAD
+The bus stop area becomes heavily congested in the evening,TRAFFIC
+Residents are receiving water only for a short period each day,WATER
+Cracked pavement is visible outside the public library,ROAD
+A loose wire is visible near the public road,ELECTRICITY
+The waste disposal area is becoming difficult to use,SANITATION
+The main lane becomes dark because several lights are off,STREET_LIGHT
+Drainage maintenance is needed near the public road,DRAINAGE
+Broken pavement is visible near the neighborhood shopping area,ROAD
+Uncollected waste is creating a bad smell near houses,SANITATION
+The electrical connection near the bus stand needs repair,ELECTRICITY
+The drain near the community hall is filled with debris,DRAINAGE
+A broken road patch is affecting vehicles near the bus stop,ROAD
+The water connection near our building is not functioning,WATER
+The light pole outside the apartment complex needs repair,STREET_LIGHT
+Garbage bags are piling up beside the residential lane,SANITATION
+A leaking public pipeline needs repair near the junction,WATER
+Water is backing up from the local sewer line,DRAINAGE
+The garbage truck has missed our street repeatedly,SANITATION
+Water service is unavailable in the western part of the locality,WATER
+The waste collection point has not been cleaned recently,SANITATION
+Traffic is slowing down near the main market junction,TRAFFIC
+A damaged road section is visible near the government building,ROAD
+The internal road has broken asphalt near the apartment gate,ROAD
+An electric connection near the market is not working,ELECTRICITY
+Loose stones and damaged pavement are making the lane difficult to use,ROAD
+Household waste has been dumped along the roadside,SANITATION
+The residential block is experiencing repeated power cuts,ELECTRICITY
+The local power supply has become unstable,ELECTRICITY
+Vehicles are blocking the service road during peak hours,TRAFFIC
+A broken pipe is affecting water service to nearby houses,WATER
+The sewer outlet near the market is not clearing properly,DRAINAGE
+The connecting road between two streets is badly damaged,ROAD
+The road near the railway overbridge needs resurfacing,ROAD
+An electrical pole needs inspection near the community center,ELECTRICITY
+The intersection experiences traffic delays every evening,TRAFFIC
+The road shoulder has collapsed near the drainage channel,ROAD
+The roadside drain is overflowing after moderate rain,DRAINAGE
+Multiple potholes are visible on the road beside the bus depot,ROAD
+Food waste is accumulating near the neighborhood entrance,SANITATION
+Power has been unavailable in our lane for several hours,ELECTRICITY
+Several waste containers require cleaning and emptying,SANITATION
+Several homes are receiving very little municipal water,WATER
+Uneven pavement is causing difficulty for cyclists and two wheelers,ROAD
+Garbage collection is irregular in this neighborhood,SANITATION
+A sewer blockage is causing water to collect near houses,DRAINAGE
+Several residents reported a sudden interruption in water supply,WATER
+Electricity is unavailable in several houses on our street,ELECTRICITY
+An electrical wire is hanging from a damaged pole,ELECTRICITY
+A pipeline leak is visible near the neighborhood entrance,WATER
+The overhead water connection is not receiving regular supply,WATER
+A light pole near the residential entrance remains switched off,STREET_LIGHT
+The public water pipe is wasting water because of a leak,WATER
+The street corner needs cleaning because of accumulated waste,SANITATION
+A damaged lamp is leaving the road poorly illuminated,STREET_LIGHT
+An electric pole appears unstable near the junction,ELECTRICITY
+Several buildings have lost electricity since afternoon,ELECTRICITY
+Two lamps along the service road are not working,STREET_LIGHT
+The neighborhood has low water pressure throughout the day,WATER
+Residents are facing frequent electricity interruptions,ELECTRICITY
+The residential drain has accumulated mud and waste,DRAINAGE
+The drain near the school boundary is clogged,DRAINAGE
+A damaged supply pipe is leaking onto the roadside,WATER
+The open drain is filled with leaves and waste,DRAINAGE
+The roadside waste pile needs immediate municipal collection,SANITATION
+The street lamp near the community center is not working,STREET_LIGHT
+Electricity service is not reaching several houses,ELECTRICITY
+Rainwater is collecting because the drainage channel is clogged,DRAINAGE
+The school zone needs better traffic management,TRAFFIC
+Dirty water is standing beside the residential road,DRAINAGE
+Road surface is damaged near the municipal office entrance,ROAD
+Several garbage bins are full near the market,SANITATION
+Houses in this lane have not received their normal water supply,WATER
+Traffic is building up near the railway station,TRAFFIC
+Vehicles are parked along both sides of the narrow lane,TRAFFIC
+Power supply has been interrupted multiple times today,ELECTRICITY
+Power supply has stopped in one section of the neighborhood,ELECTRICITY
+A damaged cable is lying close to the roadside,ELECTRICITY
+The main residential street has multiple damaged sections,ROAD
+A damaged drainage section is causing water accumulation,DRAINAGE
+Water is leaking continuously from a roadside connection,WATER
+Unauthorized parking is narrowing the road near the shops,TRAFFIC
+Heavy vehicle movement is causing congestion near the school,TRAFFIC
+Damaged asphalt is creating an uneven driving surface,ROAD
+The roadside drain is blocked near the apartment entrance,DRAINAGE
+A street lamp near the market requires repair,STREET_LIGHT
+The road near the college has severe peak-hour congestion,TRAFFIC
+The lamp on the residential corner has stopped working,STREET_LIGHT
+Several lamps are dark near the neighborhood park,STREET_LIGHT
+The community water point is not working properly,WATER
+Household garbage is scattered around the collection area,SANITATION
+Road damage is causing vehicles to slow down near the junction,ROAD
+Water supply has been interrupted in our street since morning,WATER
+A streetlight near the market entrance is very dim,STREET_LIGHT
+Water is stagnating beside the road after rainfall,DRAINAGE
+The junction requires better control during busy hours,TRAFFIC
+The local distribution line appears to have a fault,ELECTRICITY

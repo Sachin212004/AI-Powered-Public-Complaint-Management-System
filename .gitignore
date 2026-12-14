@@ -1,0 +1,52 @@
+
+# Python virtual environments
+**/venv/
+**/.venv/
+**/*_venv/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Node.js dependencies
+**/node_modules/
+**/dist/
+**/build/
+
+# Java build files
+**/target/
+*.class
+
+# Large datasets
+/datasets/
+*.zip
+*.rar
+*.7z
+
+# AI model caches
+**/.cache/
+**/huggingface/
+**/checkpoints/
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.bin
+
+# Sensitive information
+.env
+.env.*
+!.env.example
+**/application-local.properties
+
+# User-uploaded files
+**/uploads/
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

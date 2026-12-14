@@ -1,0 +1,301 @@
+text,severity
+Minor drain blockage with no standing water,LOW
+Traffic signal is not working at a busy junction,MEDIUM
+Waste collection has stopped for several days,MEDIUM
+A street lamp is flickering occasionally,LOW
+One garbage bin is nearly full,LOW
+Open manhole is present on a busy road,HIGH
+A large open hole in the middle of the road is creating an immediate safety hazard,HIGH
+A critical road blockage is stopping emergency and public transport vehicles,HIGH
+A minor garbage pile is present near the roadside,LOW
+One lamp post needs routine inspection,LOW
+Garbage accumulation is attracting insects near the market,MEDIUM
+Large pothole causing vehicles to slow down,MEDIUM
+Small pothole on a quiet residential road,LOW
+A street light is flickering at night,LOW
+Water pipe is leaking continuously on the street,MEDIUM
+A very deep pothole is creating a serious accident risk for motorcycles,HIGH
+A blocked drain is creating standing water on the roadside,MEDIUM
+There is a small water leak from a public tap,LOW
+Road damage is creating difficulty for regular traffic,MEDIUM
+A large pothole has caused multiple vehicle accidents near a school,HIGH
+A large drain blockage has flooded several houses,HIGH
+A large sewage overflow is spreading across a busy residential street,HIGH
+No drinking water is available for the entire neighborhood,HIGH
+A broken high voltage cable is sparking near pedestrians,HIGH
+A dangerous electrical pole is leaning over a crowded public road,HIGH
+A deep road crater is causing repeated accidents on a busy highway,HIGH
+An electrical fault is affecting several residential connections,MEDIUM
+A major water outage is affecting schools and hospitals in the area,HIGH
+Small amount of waste accumulated near a public bin,LOW
+Electrical wire has fallen onto the public road,HIGH
+Several potholes are affecting daily traffic,MEDIUM
+Several street lights are not working on the main road,MEDIUM
+Deep potholes across the main road are causing repeated accidents,HIGH
+Minor garbage accumulation near the park,LOW
+Small drainage blockage with no standing water,LOW
+A fallen power line is lying across a school entrance,HIGH
+Garbage accumulation is blocking part of the roadside,MEDIUM
+Major road damage is causing frequent accidents,HIGH
+Minor water leakage from a public tap,LOW
+Garbage is creating a serious health hazard near the hospital,HIGH
+Multiple electrical wires are sparking near a crowded market,HIGH
+Garbage collection is slightly delayed on one street,LOW
+A small crack is visible on the pavement,LOW
+Drainage water is collecting on the roadside,MEDIUM
+Small water leakage near the house,LOW
+A few plastic items are scattered near a bin,LOW
+Complete water supply failure is affecting a large residential area,HIGH
+A severe road collapse has completely blocked an important route,HIGH
+A small pothole is away from the main traffic route,LOW
+Sewage is collecting near houses but has not entered them,MEDIUM
+Garbage has accumulated for several collection cycles,MEDIUM
+A damaged road section is affecting normal traffic flow,MEDIUM
+A small pothole is present on a quiet residential lane,LOW
+Small pothole on the side road,LOW
+A deep pothole on the main highway has already caused motorcycle accidents,HIGH
+One streetlight is not working in a small side street,LOW
+Traffic signal failure is creating dangerous traffic conditions,HIGH
+Small garbage pile that does not block the road,LOW
+Minor road surface damage near a residential area,LOW
+A deep road hole is creating an immediate danger to motorists,HIGH
+No drinking water has been available for three days in the entire neighborhood,HIGH
+Large pothole near a school is causing accidents,HIGH
+Sewage water is flooding the residential area,HIGH
+Street lights are not working across the neighborhood,MEDIUM
+Several potholes are slowing traffic on a residential road,MEDIUM
+One broken streetlight in a residential lane,LOW
+Water supply has been unavailable for one day in the area,MEDIUM
+Road damage is causing vehicles to slow down significantly,MEDIUM
+A large pothole is affecting vehicles but no accidents have occurred,MEDIUM
+A streetlight failure is making a busy lane poorly lit,MEDIUM
+Traffic is regularly congested near the school area,MEDIUM
+Water contamination is affecting hundreds of residents,HIGH
+A broken water main has flooded the street and damaged nearby property,HIGH
+A leaking pipeline is affecting several nearby houses,MEDIUM
+A pothole near a school is putting children and vehicles at serious risk,HIGH
+Minor drainage buildup is present after light rain,LOW
+A large-scale power failure has affected essential public facilities,HIGH
+A broken traffic signal is causing traffic delays at a junction,MEDIUM
+Small amount of garbage near the roadside,LOW
+One street lamp requires replacement,LOW
+The main road has multiple cracks that require repair,MEDIUM
+Water leakage is flooding part of a busy street,MEDIUM
+Sewage overflow is spreading across the main road,HIGH
+Water leakage from a tap is limited,LOW
+A minor road surface crack needs maintenance,LOW
+Street lights are completely out on a dangerous highway section,HIGH
+A water pipeline leak is wasting water along the street,MEDIUM
+Minor drainage blockage with no flooding,LOW
+A few potholes on a side street with little traffic,LOW
+A few road cracks are visible but traffic is unaffected,LOW
+Drain blockage is causing water to collect after rain,MEDIUM
+Several homes are experiencing irregular water supply,MEDIUM
+A small road defect is not affecting vehicles,LOW
+Sewage is overflowing onto the entrance of a public hospital,HIGH
+A major drainage failure has flooded homes and blocked the road,HIGH
+A small quantity of waste is lying near a corner,LOW
+Road surface has a few small cracks,LOW
+Water supply has been interrupted for several hours,MEDIUM
+A drainage blockage is causing repeated roadside flooding,MEDIUM
+A live electrical wire has fallen onto the main road,HIGH
+Garbage bin is slightly overflowing,LOW
+Road is badly damaged in several places,MEDIUM
+A few shallow cracks are visible on the roadside,LOW
+A small amount of waste needs routine collection,LOW
+A fallen electrical cable is creating immediate danger to pedestrians,HIGH
+One street light has stopped working,LOW
+Streetlights are off near a moderately busy junction,MEDIUM
+Traffic congestion is delaying vehicles during peak hours,MEDIUM
+Street light is not working in a small lane,LOW
+Severe road damage is making the highway unsafe for vehicles,HIGH
+Water supply is unavailable in one locality for several hours,MEDIUM
+A major road collapse is blocking emergency vehicle access,HIGH
+Several streetlights are not working in a neighborhood,MEDIUM
+Drainage overflow is affecting pedestrian movement,MEDIUM
+Several potholes are slowing traffic during peak hours,MEDIUM
+A large fire risk is reported from exposed electrical wiring near shops,HIGH
+Multiple dangerous potholes are causing frequent accidents,HIGH
+A sewage pipe has burst and contaminated a major public area,HIGH
+Small debris has accumulated near a drain,LOW
+A large pothole has already caused an accident on the main road,HIGH
+A few potholes are present on a low traffic lane,LOW
+Minor water leakage from a public pipe,LOW
+A dangerous pothole is causing motorcycles to lose control,HIGH
+A shallow drain blockage is causing no flooding,LOW
+Multiple road cracks are making driving difficult,MEDIUM
+A minor water supply interruption occurred briefly,LOW
+Illegal parking is seriously narrowing a busy road,MEDIUM
+Sewage overflow has entered several houses and creates a serious health risk,HIGH
+Drain is partially blocked and causing water stagnation,MEDIUM
+A deep pothole on the highway has caused several vehicles to nearly crash,HIGH
+Floodwater from a blocked major drain has entered several houses,HIGH
+A major water pipeline has burst and flooded the main road,HIGH
+Minor road damage with no effect on traffic,LOW
+Heavy sewage overflow is spreading through a densely populated area,HIGH
+Minor road crack near residential area,LOW
+A blocked drain is causing water to collect on the street,MEDIUM
+A road obstruction is preventing ambulances from reaching the hospital,HIGH
+Waste overflow is causing an unpleasant smell near homes,MEDIUM
+Power interruptions are occurring repeatedly in the neighborhood,MEDIUM
+A power outage has affected several buildings for hours,MEDIUM
+One residential streetlight has reduced brightness,LOW
+Water pressure is slightly low for a short period,LOW
+Traffic obstruction is affecting one major lane,MEDIUM
+A major bridge approach road is damaged and unsafe for vehicles,HIGH
+Large amount of garbage has accumulated near houses,MEDIUM
+A streetlight is dim but the road remains usable,LOW
+Water pressure is very low across several streets,MEDIUM
+Garbage is overflowing near the bus stop,MEDIUM
+Routine cleaning is needed around a public bin,LOW
+Multiple streetlights are not working along the road,MEDIUM
+A broken power cable is creating immediate danger to pedestrians,HIGH
+Minor road wear is visible near the community center,LOW
+A blocked drain is causing repeated water accumulation,MEDIUM
+A broken water main has flooded several streets,HIGH
+A high voltage cable is damaged near a busy commercial area,HIGH
+Drainage water is collecting near several houses,MEDIUM
+Multiple waste containers require immediate collection,MEDIUM
+Illegal parking is causing regular congestion,MEDIUM
+Garbage accumulation is affecting the cleanliness of the street,MEDIUM
+A deep pothole on a high-speed road has caused multiple accidents,HIGH
+A major sewer overflow is spreading across the main street,HIGH
+A road collapse is blocking a major transport route,HIGH
+Power interruptions are affecting several buildings,MEDIUM
+Floodwater has entered homes because a major drain has failed,HIGH
+A small drainage buildup is present after light rain,LOW
+Complete water supply failure has affected several thousand residents,HIGH
+Minor debris is blocking part of a small drain,LOW
+A fallen live wire is blocking the entrance to a public building,HIGH
+A small water leak is visible from a public tap,LOW
+A small road crack is not affecting vehicle movement,LOW
+A power line has fallen near a crowded bus stop,HIGH
+Complete drinking water failure is affecting the entire neighborhood,HIGH
+One damaged road patch needs maintenance,LOW
+Traffic congestion is recurring near the market,MEDIUM
+A few leaves are blocking a small drainage opening,LOW
+Garbage pickup is slightly delayed on one lane,MEDIUM
+A few road surface cracks need routine repair,LOW
+An electrical fault is affecting multiple connections,MEDIUM
+Several residents are reporting reduced water supply,MEDIUM
+Road damage is affecting two-wheelers on the lane,MEDIUM
+Illegal parking is narrowing an important road,MEDIUM
+Heavy sewage overflow is blocking access to a hospital,HIGH
+A complete power outage is affecting essential public services,HIGH
+Several street lamps have stopped working,MEDIUM
+Several homes have irregular water supply,MEDIUM
+A small amount of garbage remains near one collection point,LOW
+Severe flooding has blocked access to several residential streets,HIGH
+Traffic is slow because of roadside parking,MEDIUM
+An electrical cable needs inspection near the roadside,MEDIUM
+A small water leak is being reported near a tap,LOW
+Heavy flooding is preventing emergency vehicles from reaching homes,HIGH
+Minor litter is scattered near a public bin,LOW
+Small roadside litter is present near a park,LOW
+A minor drain blockage is present without flooding,LOW
+Garbage collection is delayed by one day in the street,LOW
+One public water tap requires minor repair,LOW
+Garbage overflow is creating a strong smell near shops,MEDIUM
+Critical drainage flooding is affecting multiple public facilities,HIGH
+Waste has accumulated near a school entrance,MEDIUM
+One garbage container needs emptying,LOW
+Streetlights are not functioning near the school area,MEDIUM
+A damaged bridge approach road is unsafe for all vehicles,HIGH
+A few household waste bags are waiting for collection,LOW
+A small garbage pile is present near the street corner,LOW
+A street lamp requires normal maintenance,LOW
+Water pressure is slightly lower than normal,LOW
+Several street lamps need repair along the main lane,MEDIUM
+Severe drainage flooding has entered multiple homes,HIGH
+A minor pavement defect is visible near a house,LOW
+Power service has been interrupted for several hours,MEDIUM
+A few cracks are visible on the road surface,LOW
+Thousands of residents have lost drinking water after a main pipe failure,HIGH
+A high voltage wire is sparking beside a crowded market,HIGH
+Garbage bins are overflowing near the bus stop,MEDIUM
+Drainage cleaning is needed before further rainfall,MEDIUM
+Electrical sparks are occurring near a crowded public location,HIGH
+Multiple streetlights are not working on a busy lane,MEDIUM
+A drain requires routine cleaning,LOW
+Several potholes are slowing vehicles on a residential road,MEDIUM
+A small water pipe leak is not affecting homes,LOW
+Water leakage is affecting the road and nearby properties,MEDIUM
+A few road cracks are visible on a low traffic lane,LOW
+A small amount of roadside waste requires cleaning,LOW
+A leaking water pipe is affecting nearby houses,MEDIUM
+A fallen electrical pole is blocking the main road,HIGH
+Street lighting is poor along an active residential road,MEDIUM
+A dangerous electrical pole is leaning over a crowded road,HIGH
+A streetlight needs a replacement bulb,LOW
+A major drainage failure is flooding homes and public facilities,HIGH
+Water supply interruptions are affecting a large residential block,MEDIUM
+Traffic movement is difficult near the market entrance,MEDIUM
+A deep pothole on a busy highway has caused a serious accident,HIGH
+A small pothole is present on a quiet side road,LOW
+Road cracks are affecting normal vehicle movement,MEDIUM
+Minor pavement damage is visible near a side street,LOW
+Water service is unreliable in several nearby buildings,MEDIUM
+A major pipeline failure has left the locality without drinking water,HIGH
+A large pothole has already caused injuries to motorists,HIGH
+Traffic congestion is delaying buses during peak hours,MEDIUM
+An electrical transformer is sparking near a residential block,HIGH
+A small garbage pile needs routine collection,LOW
+A shallow drain needs routine maintenance,LOW
+A drainage blockage is affecting pedestrians,MEDIUM
+A sewage pipe has burst and contaminated a public area,HIGH
+Major sewage overflow is spreading through a residential area,HIGH
+A sewage line has burst near a hospital entrance,HIGH
+A water pipeline leak is wasting water along the road,MEDIUM
+One lamp is dim but the road remains accessible,LOW
+Sewage overflow has entered homes and created a health hazard,HIGH
+Water pressure is slightly reduced for a short period,LOW
+A critical electrical fault is causing sparks near residences,HIGH
+A live power cable has fallen across a busy public road,HIGH
+Drain blockage is affecting pedestrian movement,MEDIUM
+A damaged road section needs prompt repair,MEDIUM
+Electricity interruptions are occurring repeatedly,MEDIUM
+A major road failure is preventing buses and emergency vehicles from passing,HIGH
+A dangerous exposed wire is hanging at pedestrian height,HIGH
+Garbage has accumulated over several collection days,MEDIUM
+Severe drainage blockage is causing flooding across multiple lanes,HIGH
+Sewage contamination is spreading near a public school,HIGH
+A blocked drain is causing standing water near homes,MEDIUM
+One streetlight is flickering occasionally,LOW
+Garbage collection has been missed for multiple days,MEDIUM
+One street lamp is intermittently turning off,LOW
+Traffic is regularly congested near a college,MEDIUM
+A road surface section has deteriorated considerably,MEDIUM
+Water supply was briefly interrupted in the morning,LOW
+Road damage is causing vehicles to reduce speed,MEDIUM
+A burst water main is flooding the main road and properties,HIGH
+A minor drain obstruction is not affecting traffic,LOW
+Water supply has been unavailable for one full day,MEDIUM
+A collapsed road section has created a dangerous gap,HIGH
+A large water pipeline burst has flooded several houses,HIGH
+Road potholes are causing repeated vehicle complaints,MEDIUM
+One waste bin is almost full,LOW
+Severe road damage is creating immediate danger to motorists,HIGH
+Emergency access is blocked by a major traffic obstruction,HIGH
+Electricity service is unstable across the neighborhood,MEDIUM
+A streetlight is less bright than usual,LOW
+A small pothole is present near a quiet lane,LOW
+A few leaves have collected around the drain,LOW
+Water flow from the public tap is slightly low,LOW
+Power cuts are affecting shops and homes in the area,MEDIUM
+A road crater is causing repeated accidents near a school,HIGH
+A single pothole is causing minor inconvenience,LOW
+Large-scale sewage overflow is creating an immediate health risk,HIGH
+Minor water service fluctuation occurred today,LOW
+A major road blockage is preventing ambulances from passing,HIGH
+One residential streetlight needs routine replacement,LOW
+A drainage outlet is blocked and causing roadside water,MEDIUM
+A fallen power cable is creating a direct public safety hazard,HIGH
+One waste bin needs regular collection,LOW
+Severe water shortage is affecting hospitals and schools,HIGH
+A major electrical fault is causing dangerous sparks near a crowded road,HIGH
+A severe pothole has caused an accident and is blocking traffic,HIGH
+A few small weeds are growing near the roadside drain,LOW
+One garbage bag has been left beside the public bin,LOW
+Water pressure was slightly low for a short period this morning,MEDIUM
+A minor crack is visible on the pavement near a quiet lane,LOW
+A small amount of litter needs routine cleanup near the park,LOW
